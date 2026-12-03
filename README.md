@@ -1,2 +1,2 @@
 # jobscout
-JobScout capstone project
+JobScout Portfolio project!
