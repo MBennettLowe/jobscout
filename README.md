@@ -1,0 +1,2 @@
+# jobscout
+JobScout capstone project
